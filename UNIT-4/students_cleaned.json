@@ -1,0 +1,77 @@
+{
+    "summary": {
+        "mean": 71.83,
+        "min": 45,
+        "max": 95,
+        "count_per_branch": {
+            "CSE": 4,
+            "IT": 4,
+            "ECE": 4
+        }
+    },
+    "records": [
+        {
+            "ID": 101,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Active"
+        },
+        {
+            "ID": 102,
+            "Name": "Diya",
+            "Branch": "IT",
+            "Score": 76,
+            "Status": "Active"
+        },
+        {
+            "ID": 104,
+            "Name": "Sneha",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Active"
+        },
+        {
+            "ID": 106,
+            "Name": "Meera",
+            "Branch": "ECE",
+            "Score": 81,
+            "Status": "Active"
+        },
+        {
+            "ID": 107,
+            "Name": "Arjun",
+            "Branch": "CSE",
+            "Score": 67,
+            "Status": "Active"
+        },
+        {
+            "ID": 108,
+            "Name": "Pooja",
+            "Branch": "IT",
+            "Score": 73,
+            "Status": "Active"
+        },
+        {
+            "ID": 110,
+            "Name": "Ishita",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Active"
+        },
+        {
+            "ID": 111,
+            "Name": "Nikhil",
+            "Branch": "IT",
+            "Score": 62,
+            "Status": "Active"
+        },
+        {
+            "ID": 112,
+            "Name": "Riya",
+            "Branch": "ECE",
+            "Score": 70,
+            "Status": "Active"
+        }
+    ]
+}
